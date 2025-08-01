@@ -1,0 +1,281 @@
+/* RTL (Arabic) Styles */
+[dir="rtl"] {
+    direction: rtl;
+    text-align: right;
+}
+
+[dir="rtl"] body {
+    font-family: 'Cairo', 'Amiri', 'Noto Sans Arabic', sans-serif;
+}
+
+/* Navigation RTL */
+[dir="rtl"] .nav-container {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-brand .logo {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-menu {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-link::after {
+    right: 0;
+    left: auto;
+}
+
+/* Language toggle RTL */
+[dir="rtl"] .language-toggle {
+    left: var(--spacing-lg);
+    right: auto;
+}
+
+[dir="rtl"] .lang-btn {
+    flex-direction: row-reverse;
+}
+
+/* Floating CTA RTL */
+[dir="rtl"] .floating-cta {
+    left: var(--spacing-xl);
+    right: auto;
+}
+
+[dir="rtl"] .floating-btn {
+    flex-direction: row-reverse;
+}
+
+/* Hero Section RTL */
+[dir="rtl"] .hero-container {
+    grid-template-columns: 1fr 1fr;
+}
+
+[dir="rtl"] .hero-badge {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .hero-cta {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .hero-stats {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .card-header {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .card-dots {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .metric {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+/* Buttons RTL */
+[dir="rtl"] .cta-btn {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .cta-btn.primary:hover {
+    transform: translateY(-2px);
+}
+
+[dir="rtl"] .cta-btn.secondary:hover {
+    transform: translateY(-2px);
+}
+
+/* Features Section RTL */
+[dir="rtl"] .feature-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Steps Section RTL */
+[dir="rtl"] .steps-container {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .step-arrow {
+    transform: scaleX(-1);
+}
+
+/* Services Section RTL */
+[dir="rtl"] .service-header {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+[dir="rtl"] .service-features li {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+/* Partners Section RTL */
+[dir="rtl"] .partner-logo {
+    flex-direction: row-reverse;
+}
+
+/* CTA Section RTL */
+[dir="rtl"] .cta-buttons {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .cta-note {
+    flex-direction: row-reverse;
+}
+
+/* Contact Section RTL */
+[dir="rtl"] .contact-method {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+[dir="rtl"] .method-info {
+    text-align: right;
+}
+
+[dir="rtl"] .download-buttons {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .download-btn {
+    flex-direction: row-reverse;
+}
+
+/* Footer RTL */
+[dir="rtl"] .footer-brand .logo {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .social-links {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .footer-bottom {
+    flex-direction: row-reverse;
+}
+
+[dir="rtl"] .footer-legal {
+    flex-direction: row-reverse;
+}
+
+/* Form RTL */
+[dir="rtl"] .form-group label {
+    text-align: right;
+}
+
+[dir="rtl"] .form-group input,
+[dir="rtl"] .form-group textarea {
+    text-align: right;
+}
+
+/* Mobile RTL adjustments */
+@media (max-width: 768px) {
+    [dir="rtl"] .nav-menu {
+        text-align: right;
+    }
+    
+    [dir="rtl"] .hero-cta {
+        flex-direction: column;
+    }
+    
+    [dir="rtl"] .steps-container {
+        flex-direction: column;
+    }
+    
+    [dir="rtl"] .step-arrow {
+        transform: rotate(-90deg);
+    }
+    
+    [dir="rtl"] .cta-buttons {
+        flex-direction: column;
+    }
+    
+    [dir="rtl"] .download-buttons {
+        flex-direction: column;
+    }
+    
+    [dir="rtl"] .floating-cta {
+        left: var(--spacing-lg);
+        right: auto;
+    }
+    
+    [dir="rtl"] .language-toggle {
+        left: var(--spacing-md);
+        right: auto;
+    }
+}
+
+/* Text alignment for RTL */
+[dir="rtl"] .section-header {
+    text-align: center;
+}
+
+[dir="rtl"] .hero-content {
+    text-align: right;
+}
+
+[dir="rtl"] .step {
+    text-align: center;
+}
+
+[dir="rtl"] .cta-section {
+    text-align: center;
+}
+
+/* Arabic font improvements */
+[dir="rtl"] .hero-title,
+[dir="rtl"] .section-title,
+[dir="rtl"] .cta-title,
+[dir="rtl"] .contact-title {
+    font-family: 'Cairo', 'Amiri', sans-serif;
+    line-height: 1.4;
+}
+
+[dir="rtl"] .hero-description,
+[dir="rtl"] .section-description,
+[dir="rtl"] .feature-description,
+[dir="rtl"] .step-description,
+[dir="rtl"] .service-description {
+    line-height: 1.8;
+}
+
+/* Number formatting for Arabic */
+[dir="rtl"] .stat-number,
+[dir="rtl"] .step-number,
+[dir="rtl"] .metric-value {
+    font-family: 'Inter', sans-serif; /* Keep numbers in Latin font */
+}
+
+/* RTL specific spacing adjustments */
+[dir="rtl"] .hero-badge {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+[dir="rtl"] .nav-link {
+    margin-left: var(--spacing-lg);
+    margin-right: 0;
+}
+
+/* Fix icon directions for RTL */
+[dir="rtl"] .step-arrow i,
+[dir="rtl"] .cta-btn i[data-lucide="arrow-right"] {
+    transform: scaleX(-1);
+}
+
+/* Ensure proper text flow in RTL */
+[dir="rtl"] p,
+[dir="rtl"] div,
+[dir="rtl"] span {
+    text-align: right;
+}
+
+[dir="rtl"] .section-header p,
+[dir="rtl"] .cta-section p {
+    text-align: center;
+}

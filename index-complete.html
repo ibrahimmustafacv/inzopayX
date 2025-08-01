@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inzopay - Advanced Digital Payment Solutions</title>
+    <meta name="description" content="Transform your business with Inzopay's secure digital payment platform. Process payments globally, manage digital products, and grow your revenue with our advanced payment solutions.">
+    <meta name="keywords" content="digital payments, online payment processing, payment gateway, digital products, e-commerce solutions">
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Embedded CSS -->
+    <style>
+        /* CSS Variables */
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #8b5cf6;
+            --accent-color: #f093fb;
+            --success-color: #10b981;
+            --warning-color: #f59e0b;
+            --error-color: #ef4444;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-300: #d1d5db;
+            --gray-400: #9ca3af;
+            --gray-500: #6b7280;
+            --gray-600: #4b5563;
+            --gray-700: #374151;
+            --gray-800: #1f2937;
+            --gray-900: #111827;
+            
+            --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-family-secondary: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            
+            --font-size-xs: 0.75rem;
+            --font-size-sm: 0.875rem;
+            --font-size-base: 1rem;
+            --font-size-lg: 1.125rem;
+            --font-size-xl: 1.25rem;
+            --font-size-2xl: 1.5rem;
+            --font-size-3xl: 1.875rem;
+            --font-size-4xl: 2.25rem;
+            --font-size-5xl: 3rem;
+            --font-size-6xl: 3.75rem;
+            
+            --spacing-xs: 0.25rem;
+            --spacing-sm: 0.5rem;
+            --spacing-md: 0.75rem;
+            --spacing-lg: 1rem;
+            --spacing-xl: 1.5rem;
+            --spacing-2xl: 2rem;
+            --spacing-3xl: 3rem;
+            --spacing-4xl: 4rem;
+            
+            --radius-sm: 0.25rem;
+            --radius-md: 0.375rem;
+            --radius-lg: 0.5rem;
+            --radius-xl: 0.75rem;
+            --radius-2xl: 1rem;
+            --radius-full: 9999px;
+            
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            
+            --transition-fast: 150ms ease;
+            --transition-normal: 300ms ease;
+            --transition-slow: 500ms ease;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-family-primary);
+            line-height: 1.6;
+            color: var(--gray-800);
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--gray-200);
+            z-index: 1000;
+            transition: all var(--transition-normal);
+        }
+
+        .nav-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            font-size: var(--font-size-xl);
+            font-weight: 800;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-xl);
+            list-style: none;
+        }
+
+        .nav-link {
+            color: var(--gray-600);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color var(--transition-fast);
+            position: relative;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-color);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-color);
+            transition: width var(--transition-normal);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-md) var(--spacing-lg);
+            border: none;
+            border-radius: var(--radius-lg);
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all var(--transition-normal);
+            font-size: var(--font-size-sm);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .lang-toggle {
+            background: var(--gray-100);
+            border: 1px solid var(--gray-300);
+            color: var(--gray-700);
+            padding: var(--spacing-sm) var(--spacing-md);
+            border-radius: var(--radius-md);
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .lang-toggle:hover {
+            background: var(--gray-200);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 8rem 2rem 6rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-title {
+            font-size: var(--font-size-5xl);
+            font-weight: 900;
+            margin-bottom: var(--spacing-xl);
+            font-family: var(--font-family-secondary);
+            background: linear-gradient(135deg, #ffffff, #f093fb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-description {
+            font-size: var(--font-size-xl);
+            margin-bottom: var(--spacing-3xl);
+            opacity: 0.95;
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: var(--spacing-lg);
+            justify-content: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        .btn-large {
+            padding: var(--spacing-lg) var(--spacing-2xl);
+            font-size: var(--font-size-lg);
+            border-radius: var(--radius-xl);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.3);
+            border-color: rgba(255, 255, 255, 0.5);
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-3xl);
+            margin-top: var(--spacing-3xl);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: var(--font-size-3xl);
+            font-weight: 800;
+            color: var(--accent-color);
+        }
+
+        .stat-label {
+            font-size: var(--font-size-sm);
+            opacity: 0.9;
+            margin-top: var(--spacing-xs);
+        }
+
+        /* Features Section */
+        .section {
+            padding: 6rem 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-4xl);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .section-title {
+            font-size: var(--font-size-4xl);
+            font-weight: 800;
+            color: var(--gray-800);
+            margin-bottom: var(--spacing-lg);
+            font-family: var(--font-family-secondary);
+        }
+
+        .section-description {
+            font-size: var(--font-size-lg);
+            color: var(--gray-600);
+            line-height: 1.7;
+        }
+
+        /* Interactive Feature Showcase */
+        .feature-showcase {
+            margin-bottom: var(--spacing-3xl);
+            background: white;
+            border-radius: var(--radius-2xl);
+            padding: var(--spacing-2xl);
+            box-shadow: 20px 20px 60px #d1d9e6, -20px -20px 60px #ffffff;
+        }
+
+        .feature-tabs {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-2xl);
+            justify-content: center;
+        }
+
+        .feature-tab {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-md) var(--spacing-lg);
+            background: var(--gray-100);
+            border: none;
+            border-radius: var(--radius-xl);
+            color: var(--gray-600);
+            font-weight: 500;
+            cursor: pointer;
+            transition: all var(--transition-normal);
+        }
+
+        .feature-tab.active {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .feature-content {
+            position: relative;
+            min-height: 400px;
+        }
+
+        .feature-panel {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: center;
+            opacity: 0;
+            transform: translateX(30px);
+            transition: all var(--transition-normal);
+            pointer-events: none;
+        }
+
+        .feature-panel.active {
+            position: relative;
+            opacity: 1;
+            transform: translateX(0);
+            pointer-events: all;
+        }
+
+        /* World Map Visual */
+        .world-map {
+            width: 300px;
+            height: 200px;
+            background: linear-gradient(135deg, #4c51bf, #667eea);
+            border-radius: var(--radius-2xl);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .continent {
+            position: absolute;
+            cursor: pointer;
+        }
+
+        .continent[data-region="na"] { top: 30%; left: 20%; }
+        .continent[data-region="eu"] { top: 25%; left: 50%; }
+        .continent[data-region="as"] { top: 35%; left: 70%; }
+        .continent[data-region="me"] { top: 45%; left: 55%; }
+
+        .pulse-dot {
+            width: 12px;
+            height: 12px;
+            background: #f093fb;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+            box-shadow: 0 0 20px rgba(240, 147, 251, 0.6);
+        }
+
+        .region-stats {
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* How It Works Section */
+        .how-it-works {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .process-timeline {
+            position: relative;
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .timeline-track {
+            position: absolute;
+            top: 50px;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: var(--gray-300);
+            border-radius: 2px;
+            z-index: 1;
+        }
+
+        .timeline-progress {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 2px;
+            width: 33%;
+            transition: width 1s ease;
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+        }
+
+        .process-step {
+            flex: 1;
+            max-width: 400px;
+            opacity: 1;
+            transition: all var(--transition-normal);
+        }
+
+        .process-step.active {
+            opacity: 1;
+            transform: scale(1.02);
+        }
+
+        .step-marker {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border: 4px solid var(--gray-300);
+            color: var(--gray-500);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-xl);
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+            transition: all var(--transition-normal);
+        }
+
+        .process-step.active .step-number {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-color: var(--primary-color);
+            color: white;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .step-pulse {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 80px;
+            height: 80px;
+            border: 2px solid var(--primary-color);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+            animation: pulse 2s infinite;
+        }
+
+        .process-step.active .step-pulse {
+            opacity: 1;
+        }
+
+        .step-content {
+            background: white;
+            border-radius: var(--radius-2xl);
+            padding: var(--spacing-xl);
+            box-shadow: 10px 10px 30px #d1d9e6, -10px -10px 30px #ffffff;
+            transition: all var(--transition-normal);
+            opacity: 1;
+        }
+
+        .process-step.active .step-content {
+            box-shadow: 20px 20px 60px #c8d0dd, -20px -20px 60px #ffffff;
+            opacity: 1;
+        }
+
+        .step-visual {
+            margin-bottom: var(--spacing-lg);
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Step Mockups */
+        .signup-mockup, .dashboard-mockup, .sales-mockup {
+            background: var(--gray-100);
+            border-radius: var(--radius-lg);
+            padding: var(--spacing-md);
+            width: 280px;
+            border: 1px solid var(--gray-200);
+        }
+
+        .mockup-window, .dashboard-header, .sales-header {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: var(--spacing-sm);
+            margin-bottom: var(--spacing-sm);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: var(--font-size-sm);
+            font-weight: 500;
+        }
+
+        .window-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .window-dots span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--gray-400);
+        }
+
+        .signup-form, .dashboard-content, .sales-activity {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: var(--spacing-md);
+        }
+
+        .form-field {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .field-label {
+            font-size: var(--font-size-xs);
+            color: var(--gray-600);
+            margin-bottom: 4px;
+        }
+
+        .field-input {
+            height: 24px;
+            background: var(--gray-100);
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .typing-animation::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 8px;
+            width: 2px;
+            height: 12px;
+            background: var(--primary-color);
+            animation: blink 1s infinite;
+        }
+
+        .signup-button {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: var(--spacing-sm);
+            border-radius: 4px;
+            text-align: center;
+            font-size: var(--font-size-sm);
+            font-weight: 600;
+        }
+
+        .step-info h3 {
+            font-size: var(--font-size-lg);
+            font-weight: 700;
+            color: var(--gray-800);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .step-description {
+            color: var(--gray-700);
+            line-height: 1.6;
+            margin-bottom: var(--spacing-lg);
+            font-weight: 500;
+        }
+
+        .step-features {
+            list-style: none;
+        }
+
+        .step-features li {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-sm);
+            color: var(--gray-800);
+            font-size: var(--font-size-sm);
+            font-weight: 500;
+        }
+
+        .step-features i {
+            color: var(--success-color);
+            font-size: var(--font-size-sm);
+        }
+
+        /* Step Navigation */
+        .step-navigation {
+            display: flex;
+            justify-content: center;
+            gap: var(--spacing-lg);
+        }
+
+        .step-nav-btn {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-md) var(--spacing-lg);
+            background: white;
+            border: 2px solid var(--gray-300);
+            border-radius: var(--radius-xl);
+            cursor: pointer;
+            transition: all var(--transition-normal);
+            color: var(--gray-600);
+        }
+
+        .step-nav-btn:hover,
+        .step-nav-btn.active {
+            border-color: var(--primary-color);
+            color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-number {
+            width: 24px;
+            height: 24px;
+            background: var(--gray-300);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--font-size-sm);
+            font-weight: 600;
+            transition: all var(--transition-normal);
+        }
+
+        .step-nav-btn:hover .nav-number,
+        .step-nav-btn.active .nav-number {
+            background: var(--primary-color);
+        }
+
+        /* Partners Section */
+        .partners {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        }
+
+        .partners-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: var(--spacing-xl);
+        }
+
+        .partner-logo {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-xl);
+            background: white;
+            border-radius: var(--radius-xl);
+            box-shadow: 10px 10px 30px #d1d9e6, -10px -10px 30px #ffffff;
+            transition: all var(--transition-normal);
+            color: var(--gray-600);
+            font-weight: 600;
+        }
+
+        .partner-logo:hover {
+            transform: translateY(-5px);
+            box-shadow: 15px 15px 40px #c8d0dd, -15px -15px 40px #ffffff;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+        }
+
+        .cta-title {
+            font-size: var(--font-size-4xl);
+            font-weight: 800;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .cta-description {
+            font-size: var(--font-size-lg);
+            margin-bottom: var(--spacing-2xl);
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: var(--spacing-lg);
+            justify-content: center;
+            margin-bottom: var(--spacing-xl);
+        }
+
+        /* Contact Section */
+        .contact {
+            background: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: start;
+        }
+
+        .contact-title {
+            font-size: var(--font-size-3xl);
+            font-weight: 800;
+            color: var(--gray-800);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .contact-description {
+            color: var(--gray-600);
+            margin-bottom: var(--spacing-2xl);
+            line-height: 1.7;
+        }
+
+        .contact-methods {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-2xl);
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        .method-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .method-info h3 {
+            font-size: var(--font-size-lg);
+            font-weight: 600;
+            color: var(--gray-800);
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .method-info p {
+            color: var(--gray-600);
+            font-size: var(--font-size-sm);
+        }
+
+        /* Form Styles */
+        .form {
+            background: white;
+            padding: var(--spacing-2xl);
+            border-radius: var(--radius-2xl);
+            box-shadow: 20px 20px 60px #d1d9e6, -20px -20px 60px #ffffff;
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: var(--spacing-sm);
+            font-weight: 600;
+            color: var(--gray-700);
+            font-size: var(--font-size-sm);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: var(--spacing-md);
+            border: 2px solid var(--gray-200);
+            border-radius: var(--radius-lg);
+            font-size: var(--font-size-base);
+            transition: all var(--transition-fast);
+            background: white;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--gray-900);
+            color: var(--gray-300);
+            padding: var(--spacing-3xl) 2rem var(--spacing-xl);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-2xl);
+        }
+
+        .footer-section h3 {
+            color: white;
+            font-size: var(--font-size-lg);
+            font-weight: 700;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .footer-section a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: color var(--transition-fast);
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-color);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid var(--gray-800);
+            margin-top: var(--spacing-2xl);
+            padding-top: var(--spacing-lg);
+            text-align: center;
+            color: var(--gray-500);
+        }
+
+        /* Animations */
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.7; }
+            50% { transform: scale(1.1); opacity: 1; }
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .hero-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: var(--spacing-lg);
+            }
+            
+            .feature-panel {
+                grid-template-columns: 1fr;
+                gap: var(--spacing-lg);
+                text-align: center;
+            }
+            
+            .process-steps {
+                flex-direction: column;
+                gap: var(--spacing-xl);
+            }
+            
+            .timeline-track {
+                display: none;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-menu {
+                display: none;
+            }
+        }
+
+        /* RTL Support */
+        [dir="rtl"] {
+            font-family: 'Cairo', 'Amiri', 'Noto Sans Arabic', sans-serif;
+        }
+
+        [dir="rtl"] .hero-title {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">
+                <i data-lucide="credit-card"></i>
+                <span>Inzopay</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#features" class="nav-link" data-en="Features" data-ar="المميزات">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link" data-en="How It Works" data-ar="كيف يعمل">How It Works</a></li>
+                <li><a href="#partners" class="nav-link" data-en="Partners" data-ar="الشركاء">Partners</a></li>
+                <li><a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل">Contact</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="lang-toggle" id="lang-toggle">
+                    <span id="lang-text">عربي</span>
+                </button>
+                <a href="#cta" class="btn btn-primary">
+                    <span data-en="Try Free" data-ar="جرب مجاناً">Try Free</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-en="Transform Your Business with Advanced Digital Payment Solutions" data-ar="حوّل عملك بحلول المدفوعات الرقمية المتقدمة">
+                Transform Your Business with Advanced Digital Payment Solutions
+            </h1>
+            <p class="hero-description" data-en="Inzopay empowers businesses to sell digital products worldwide with secure payment processing, automated delivery, and comprehensive analytics. Start your free trial today." data-ar="تمكن Inzopay الشركات من بيع المنتجات الرقمية عالمياً مع معالجة مدفوعات آمنة وتسليم آلي وتحليلات شاملة. ابدأ تجربتك المجانية اليوم.">
+                Inzopay empowers businesses to sell digital products worldwide with secure payment processing, automated delivery, and comprehensive analytics. Start your free trial today.
+            </p>
+            <div class="hero-actions">
+                <a href="#" class="btn btn-primary btn-large">
+                    <span data-en="Start Free Trial" data-ar="ابدأ التجربة المجانية">Start Free Trial</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary btn-large">
+                    <i data-lucide="play-circle"></i>
+                    <span data-en="See How It Works" data-ar="شاهد كيف يعمل">See How It Works</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label" data-en="Active Users" data-ar="مستخدم نشط">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">$50M+</div>
+                    <div class="stat-label" data-en="Processed" data-ar="تم معالجته">Processed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">180+</div>
+                    <div class="stat-label" data-en="Countries" data-ar="دولة">Countries</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Why Choose Inzopay?" data-ar="لماذا تختار Inzopay؟">Why Choose Inzopay?</h2>
+                <p class="section-description" data-en="Experience the advantages of our digital payment platform designed for modern businesses" data-ar="اكتشف مزايا منصة الدفع الرقمية المصممة للشركات الحديثة">Experience the advantages of our digital payment platform designed for modern businesses</p>
+            </div>
+            
+            <!-- Interactive Feature Showcase -->
+            <div class="feature-showcase">
+                <div class="feature-tabs">
+                    <button class="feature-tab active" data-feature="global">
+                        <i data-lucide="globe"></i>
+                        <span data-en="Global Reach" data-ar="الوصول العالمي">Global Reach</span>
+                    </button>
+                    <button class="feature-tab" data-feature="security">
+                        <i data-lucide="shield"></i>
+                        <span data-en="Security" data-ar="الأمان">Security</span>
+                    </button>
+                    <button class="feature-tab" data-feature="speed">
+                        <i data-lucide="zap"></i>
+                        <span data-en="Speed" data-ar="السرعة">Speed</span>
+                    </button>
+                </div>
+                
+                <div class="feature-content">
+                    <div class="feature-panel active" id="global-panel">
+                        <div class="feature-visual">
+                            <div class="world-map">
+                                <div class="continent" data-region="na">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">2.5M</span>
+                                </div>
+                                <div class="continent" data-region="eu">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">1.8M</span>
+                                </div>
+                                <div class="continent" data-region="as">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">3.2M</span>
+                                </div>
+                                <div class="continent" data-region="me">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">850K</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-info">
+                            <h3 data-en="Reach Customers Worldwide" data-ar="وصل للعملاء حول العالم">Reach Customers Worldwide</h3>
+                            <p data-en="Process payments in 180+ countries with local payment methods and currencies. No geographic limitations." data-ar="معالجة المدفوعات في أكثر من 180 دولة بطرق دفع وعملات محلية. لا قيود جغرافية.">Process payments in 180+ countries with local payment methods and currencies. No geographic limitations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-panel" id="security-panel">
+                        <div class="feature-visual">
+                            <div style="width: 200px; height: 200px; background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); border-radius: var(--radius-2xl); display: flex; align-items: center; justify-content: center; color: white; font-size: var(--font-size-4xl);">
+                                <i data-lucide="shield-check"></i>
+                            </div>
+                        </div>
+                        <div class="feature-info">
+                            <h3 data-en="Bank-Level Security" data-ar="أمان على مستوى البنوك">Bank-Level Security</h3>
+                            <p data-en="Your data and customer payments are protected with enterprise-grade security measures and compliance standards." data-ar="بياناتك ومدفوعات العملاء محمية بتدابير أمنية على مستوى المؤسسات ومعايير الامتثال.">Your data and customer payments are protected with enterprise-grade security measures and compliance standards.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-panel" id="speed-panel">
+                        <div class="feature-visual">
+                            <div style="width: 200px; height: 200px; background: linear-gradient(135deg, var(--success-color), var(--primary-color)); border-radius: var(--radius-2xl); display: flex; align-items: center; justify-content: center; color: white; font-size: var(--font-size-4xl);">
+                                <i data-lucide="zap"></i>
+                            </div>
+                        </div>
+                        <div class="feature-info">
+                            <h3 data-en="Lightning-Fast Processing" data-ar="معالجة فائقة السرعة">Lightning-Fast Processing</h3>
+                            <p data-en="Instant payment processing and automated delivery ensure your customers get their products immediately after purchase." data-ar="معالجة فورية للمدفوعات وتسليم آلي يضمن حصول عملائك على منتجاتهم فور الشراء.">Instant payment processing and automated delivery ensure your customers get their products immediately after purchase.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="How It Works" data-ar="كيف يعمل">How It Works</h2>
+                <p class="section-description" data-en="Get started with Inzopay in three simple steps" data-ar="ابدأ مع Inzopay في ثلاث خطوات بسيطة">Get started with Inzopay in three simple steps</p>
+            </div>
+            
+            <!-- Interactive Step Process -->
+            <div class="process-timeline">
+                <div class="timeline-track">
+                    <div class="timeline-progress" id="timeline-progress"></div>
+                </div>
+                
+                <div class="process-steps">
+                    <div class="process-step active" data-step="1">
+                        <div class="step-marker">
+                            <div class="step-number">1</div>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-visual">
+                                <div class="signup-mockup">
+                                    <div class="mockup-window">
+                                        <div class="window-header">
+                                            <div class="window-dots">
+                                                <span></span><span></span><span></span>
+                                            </div>
+                                            <div class="window-title" data-en="Sign Up" data-ar="التسجيل">Sign Up</div>
+                                        </div>
+                                        <div class="signup-form">
+                                            <div class="form-field">
+                                                <div class="field-label" data-en="Email" data-ar="البريد الإلكتروني">Email</div>
+                                                <div class="field-input typing-animation"></div>
+                                            </div>
+                                            <div class="form-field">
+                                                <div class="field-label" data-en="Password" data-ar="كلمة المرور">Password</div>
+                                                <div class="field-input"></div>
+                                            </div>
+                                            <div class="signup-button">
+                                                <span data-en="Create Account" data-ar="إنشاء حساب">Create Account</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-info">
+                                <h3 class="step-title" data-en="Create Your Account" data-ar="أنشئ حسابك">Create Your Account</h3>
+                                <p class="step-description" data-en="Sign up for free in under 2 minutes. No credit card required for your 14-day trial." data-ar="اشترك مجاناً في أقل من دقيقتين. لا حاجة لبطاقة ائتمان لتجربة الـ 14 يوماً.">Sign up for free in under 2 minutes. No credit card required for your 14-day trial.</p>
+                                <ul class="step-features">
+                                    <li><i data-lucide="check"></i><span data-en="Free 14-day trial" data-ar="تجربة مجانية لمدة 14 يوماً">Free 14-day trial</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="No credit card needed" data-ar="لا حاجة لبطاقة ائتمان">No credit card needed</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Instant access" data-ar="وصول فوري">Instant access</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step" data-step="2">
+                        <div class="step-marker">
+                            <div class="step-number">2</div>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-visual">
+                                <div class="dashboard-mockup">
+                                    <div class="dashboard-header">
+                                        <div class="nav-item active" data-en="Products" data-ar="المنتجات">Products</div>
+                                        <div class="nav-item" data-en="Settings" data-ar="الإعدادات">Settings</div>
+                                        <div class="nav-item" data-en="Analytics" data-ar="التحليلات">Analytics</div>
+                                    </div>
+                                    <div class="dashboard-content">
+                                        <div style="display: flex; align-items: center; gap: var(--spacing-sm); padding: var(--spacing-sm); background: var(--gray-100); border-radius: var(--radius-md); margin-bottom: var(--spacing-sm);">
+                                            <div style="width: 32px; height: 32px; background: var(--primary-color); color: white; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center;">
+                                                <i data-lucide="file-text"></i>
+                                            </div>
+                                            <div style="flex: 1;">
+                                                <div style="font-weight: 600; font-size: var(--font-size-sm); color: var(--gray-800);" data-en="Digital Course" data-ar="دورة رقمية">Digital Course</div>
+                                                <div style="font-size: var(--font-size-sm); color: var(--success-color); font-weight: 700;">$97</div>
+                                            </div>
+                                            <div style="background: var(--success-color); color: white; padding: 2px 6px; border-radius: 12px; font-size: 10px; font-weight: 600;" data-en="Active" data-ar="نشط">Active</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-info">
+                                <h3 class="step-title" data-en="Setup Your Products" data-ar="أعد منتجاتك">Setup Your Products</h3>
+                                <p class="step-description" data-en="Configure your digital products, pricing, and payment options with our intuitive dashboard." data-ar="اضبط منتجاتك الرقمية والأسعار وخيارات الدفع باستخدام لوحة التحكم البديهية.">Configure your digital products, pricing, and payment options with our intuitive dashboard.</p>
+                                <ul class="step-features">
+                                    <li><i data-lucide="check"></i><span data-en="Drag & drop setup" data-ar="إعداد بالسحب والإفلات">Drag & drop setup</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Multiple payment methods" data-ar="طرق دفع متعددة">Multiple payment methods</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Custom branding" data-ar="علامة تجارية مخصصة">Custom branding</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step" data-step="3">
+                        <div class="step-marker">
+                            <div class="step-number">3</div>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-visual">
+                                <div class="sales-mockup">
+                                    <div class="sales-header">
+                                        <div class="sales-title" data-en="Live Sales" data-ar="المبيعات المباشرة">Live Sales</div>
+                                        <div style="display: flex; align-items: center; gap: 4px;">
+                                            <div style="width: 8px; height: 8px; background: var(--success-color); border-radius: 50%; animation: pulse 1.5s infinite;"></div>
+                                            <span data-en="Live" data-ar="مباشر">Live</span>
+                                        </div>
+                                    </div>
+                                    <div class="sales-activity">
+                                        <div style="display: flex; align-items: center; gap: var(--spacing-sm); padding: var(--spacing-sm); border-bottom: 1px solid var(--gray-200);">
+                                            <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--primary-color); display: flex; align-items: center; justify-content: center; font-size: 16px;">👤</div>
+                                            <div style="flex: 1;">
+                                                <div style="font-weight: 600; font-size: var(--font-size-sm);">John D.</div>
+                                                <div style="font-size: var(--font-size-xs); color: var(--gray-600);" data-en="purchased Digital Course" data-ar="اشترى الدورة الرقمية">purchased Digital Course</div>
+                                            </div>
+                                            <div style="margin-left: auto; font-weight: 700; color: var(--success-color);">$97</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-info">
+                                <h3 class="step-title" data-en="Start Selling" data-ar="ابدأ البيع">Start Selling</h3>
+                                <p class="step-description" data-en="Launch your payment pages and start receiving payments instantly from customers worldwide." data-ar="أطلق صفحات الدفع الخاصة بك وابدأ في تلقي المدفوعات فوراً من العملاء حول العالم.">Launch your payment pages and start receiving payments instantly from customers worldwide.</p>
+                                <ul class="step-features">
+                                    <li><i data-lucide="check"></i><span data-en="Real-time notifications" data-ar="إشعارات في الوقت الفعلي">Real-time notifications</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Automatic delivery" data-ar="تسليم تلقائي">Automatic delivery</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Global payments" data-ar="مدفوعات عالمية">Global payments</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step Navigation -->
+            <div class="step-navigation">
+                <button class="step-nav-btn active" data-target="1">
+                    <span class="nav-number">1</span>
+                    <span class="nav-label" data-en="Sign Up" data-ar="التسجيل">Sign Up</span>
+                </button>
+                <button class="step-nav-btn" data-target="2">
+                    <span class="nav-number">2</span>
+                    <span class="nav-label" data-en="Setup" data-ar="الإعداد">Setup</span>
+                </button>
+                <button class="step-nav-btn" data-target="3">
+                    <span class="nav-number">3</span>
+                    <span class="nav-label" data-en="Sell" data-ar="البيع">Sell</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="section partners" id="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Trusted by Leading Companies" data-ar="موثوق من قبل الشركات الرائدة">Trusted by Leading Companies</h2>
+                <p class="section-description" data-en="Join thousands of businesses already using Inzopay to grow their revenue" data-ar="انضم إلى آلاف الشركات التي تستخدم Inzopay لتنمية إيراداتها">Join thousands of businesses already using Inzopay to grow their revenue</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <i data-lucide="building-2"></i>
+                    <span>TechCorp</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="layers"></i>
+                    <span>DataFlow</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="zap"></i>
+                    <span>PowerSoft</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="shield"></i>
+                    <span>SecureBase</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="trending-up"></i>
+                    <span>GrowthLab</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="globe"></i>
+                    <span>WorldTech</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section" id="cta">
+        <div class="container">
+            <h2 class="cta-title" data-en="Ready to Transform Your Business?" data-ar="مستعد لتحويل عملك؟">Ready to Transform Your Business?</h2>
+            <p class="cta-description" data-en="Join thousands of businesses using Inzopay to process payments, sell digital products, and grow their revenue worldwide." data-ar="انضم إلى آلاف الشركات التي تستخدم Inzopay لمعالجة المدفوعات وبيع المنتجات الرقمية وتنمية إيراداتها عالمياً.">Join thousands of businesses using Inzopay to process payments, sell digital products, and grow their revenue worldwide.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-secondary btn-large">
+                    <span data-en="Start Free Trial" data-ar="ابدأ التجربة المجانية">Start Free Trial</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary btn-large" style="background: rgba(255, 255, 255, 0.1); border: 2px solid rgba(255, 255, 255, 0.2);">
+                    <i data-lucide="phone"></i>
+                    <span data-en="Schedule Demo" data-ar="احجز عرضاً توضيحياً">Schedule Demo</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="contact-title" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</h2>
+                    <p class="contact-description" data-en="Have questions? Our team is here to help you get started with Inzopay and optimize your digital payment solutions." data-ar="لديك أسئلة؟ فريقنا هنا لمساعدتك في البدء مع Inzopay وتحسين حلول الدفع الرقمية الخاصة بك.">Have questions? Our team is here to help you get started with Inzopay and optimize your digital payment solutions.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3 data-en="Email Support" data-ar="الدعم عبر البريد الإلكتروني">Email Support</h3>
+                                <p>support@inzopay.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3 data-en="Phone Support" data-ar="الدعم الهاتفي">Phone Support</h3>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i data-lucide="message-circle"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3 data-en="Live Chat" data-ar="الدردشة المباشرة">Live Chat</h3>
+                                <p data-en="Available 24/7" data-ar="متاح على مدار الساعة">Available 24/7</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form class="form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" data-en="Email Address" data-ar="عنوان البريد الإلكتروني">Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company" data-en="Company" data-ar="الشركة">Company</label>
+                            <input type="text" id="company" name="company" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Inzopay</h3>
+                <p data-en="Advanced digital payment solutions for modern businesses. Process payments globally and grow your revenue." data-ar="حلول دفع رقمية متقدمة للشركات الحديثة. معالجة المدفوعات عالمياً وتنمية إيراداتك.">Advanced digital payment solutions for modern businesses. Process payments globally and grow your revenue.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-en="Product" data-ar="المنتج">Product</h3>
+                <ul>
+                    <li><a href="#" data-en="Features" data-ar="المميزات">Features</a></li>
+                    <li><a href="#" data-en="Pricing" data-ar="التسعير">Pricing</a></li>
+                    <li><a href="#" data-en="API Documentation" data-ar="وثائق API">API Documentation</a></li>
+                    <li><a href="#" data-en="Integration" data-ar="التكامل">Integration</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-en="Company" data-ar="الشركة">Company</h3>
+                <ul>
+                    <li><a href="#" data-en="About Us" data-ar="معلومات عنا">About Us</a></li>
+                    <li><a href="#" data-en="Careers" data-ar="الوظائف">Careers</a></li>
+                    <li><a href="#" data-en="Press" data-ar="الصحافة">Press</a></li>
+                    <li><a href="#" data-en="Contact" data-ar="تواصل">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3 data-en="Resources" data-ar="الموارد">Resources</h3>
+                <ul>
+                    <li><a href="#" data-en="Help Center" data-ar="مركز المساعدة">Help Center</a></li>
+                    <li><a href="#" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                    <li><a href="#" data-en="Community" data-ar="المجتمع">Community</a></li>
+                    <li><a href="#" data-en="Security" data-ar="الأمان">Security</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Inzopay. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+        </div>
+    </footer>
+
+    <!-- Embedded JavaScript -->
+    <script>
+        // DOM Content Loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize Lucide icons
+            lucide.createIcons();
+            
+            // Initialize components
+            initializeNavigation();
+            initializeLanguageToggle();
+            initializeScrollAnimations();
+            initializeFormHandling();
+            initializeSmoothScrolling();
+            initializeInteractiveFeatures();
+            initializeProcessTimeline();
+            
+            // Add loading animation
+            document.body.classList.add('loaded');
+        });
+
+        // Navigation functionality
+        function initializeNavigation() {
+            const navbar = document.querySelector('.navbar');
+            
+            // Navbar scroll effect
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                    navbar.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+                } else {
+                    navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                    navbar.style.boxShadow = 'none';
+                }
+            });
+        }
+
+        // Language toggle functionality
+        function initializeLanguageToggle() {
+            const langToggle = document.getElementById('lang-toggle');
+            const langText = document.getElementById('lang-text');
+            const html = document.documentElement;
+            
+            let isArabic = false;
+
+            if (langToggle) {
+                langToggle.addEventListener('click', function() {
+                    isArabic = !isArabic;
+                    
+                    if (isArabic) {
+                        html.setAttribute('dir', 'rtl');
+                        html.setAttribute('lang', 'ar');
+                        langText.textContent = 'English';
+                        
+                        // Load Arabic fonts
+                        if (!document.getElementById('arabic-font')) {
+                            const link = document.createElement('link');
+                            link.id = 'arabic-font';
+                            link.rel = 'stylesheet';
+                            link.href = 'https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Amiri:wght@400;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800;900&display=swap';
+                            document.head.appendChild(link);
+                        }
+                    } else {
+                        html.setAttribute('dir', 'ltr');
+                        html.setAttribute('lang', 'en');
+                        langText.textContent = 'عربي';
+                    }
+                    
+                    // Update content
+                    updateContent(isArabic);
+                });
+            }
+        }
+
+        // Update content based on language
+        function updateContent(isArabic) {
+            const elements = document.querySelectorAll('[data-en][data-ar]');
+            elements.forEach(element => {
+                const englishText = element.getAttribute('data-en');
+                const arabicText = element.getAttribute('data-ar');
+                element.textContent = isArabic ? arabicText : englishText;
+            });
+        }
+
+        // Scroll animations
+        function initializeScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            const animatedElements = document.querySelectorAll('.section');
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'all 0.6s ease-out';
+                observer.observe(el);
+            });
+        }
+
+        // Form handling
+        function initializeFormHandling() {
+            const contactForm = document.getElementById('contact-form');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form data
+                    const formData = new FormData(contactForm);
+                    const data = Object.fromEntries(formData);
+                    
+                    // Show loading state
+                    const submitBtn = contactForm.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = '<span>Sending...</span>';
+                    submitBtn.disabled = true;
+                    
+                    // Simulate form submission
+                    setTimeout(() => {
+                        // Reset form
+                        contactForm.reset();
+                        
+                        // Reset button
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                        
+                        // Show success message
+                        alert('Message sent successfully!');
+                        
+                    }, 2000);
+                });
+            }
+        }
+
+        // Smooth scrolling for anchor links
+        function initializeSmoothScrolling() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const href = this.getAttribute('href');
+                    if (href && href.length > 1) {
+                        const target = document.querySelector(href);
+                        if (target) {
+                            const offsetTop = target.offsetTop - 80; // Account for fixed navbar
+                            
+                            window.scrollTo({
+                                top: offsetTop,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+        }
+
+        // Interactive Features Functionality
+        function initializeInteractiveFeatures() {
+            const featureTabs = document.querySelectorAll('.feature-tab');
+            const featurePanels = document.querySelectorAll('.feature-panel');
+            
+            featureTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const targetFeature = this.getAttribute('data-feature');
+                    
+                    // Remove active class from all tabs and panels
+                    featureTabs.forEach(t => t.classList.remove('active'));
+                    featurePanels.forEach(p => p.classList.remove('active'));
+                    
+                    // Add active class to clicked tab and corresponding panel
+                    this.classList.add('active');
+                    const targetPanel = document.getElementById(targetFeature + '-panel');
+                    if (targetPanel) {
+                        targetPanel.classList.add('active');
+                    }
+                    
+                    // Add subtle animation
+                    setTimeout(() => {
+                        lucide.createIcons();
+                    }, 100);
+                });
+            });
+            
+            // Auto-rotate features every 8 seconds
+            let currentFeature = 0;
+            const features = ['global', 'security', 'speed'];
+            
+            setInterval(() => {
+                currentFeature = (currentFeature + 1) % features.length;
+                const nextTab = document.querySelector(`[data-feature="${features[currentFeature]}"]`);
+                if (nextTab && !nextTab.classList.contains('active')) {
+                    nextTab.click();
+                }
+            }, 8000);
+        }
+
+        // Process Timeline Functionality
+        function initializeProcessTimeline() {
+            const stepNavBtns = document.querySelectorAll('.step-nav-btn');
+            const processSteps = document.querySelectorAll('.process-step');
+            const timelineProgress = document.getElementById('timeline-progress');
+            
+            let currentStep = 1;
+            
+            stepNavBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const targetStep = parseInt(this.getAttribute('data-target'));
+                    switchToStep(targetStep);
+                });
+            });
+            
+            function switchToStep(stepNumber) {
+                currentStep = stepNumber;
+                
+                // Update navigation buttons
+                stepNavBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                    if (parseInt(btn.getAttribute('data-target')) === stepNumber) {
+                        btn.classList.add('active');
+                    }
+                });
+                
+                // Update process steps
+                processSteps.forEach(step => {
+                    step.classList.remove('active');
+                    if (parseInt(step.getAttribute('data-step')) === stepNumber) {
+                        step.classList.add('active');
+                    }
+                });
+                
+                // Update timeline progress
+                const progressPercentage = ((stepNumber - 1) / (processSteps.length - 1)) * 100;
+                if (timelineProgress) {
+                    timelineProgress.style.width = progressPercentage + '%';
+                }
+                
+                // Reinitialize icons for the new content
+                setTimeout(() => {
+                    lucide.createIcons();
+                }, 100);
+            }
+            
+            // Auto-advance steps every 10 seconds
+            setInterval(() => {
+                const nextStep = currentStep >= processSteps.length ? 1 : currentStep + 1;
+                switchToStep(nextStep);
+            }, 10000);
+            
+            // Initialize first step as active
+            switchToStep(1);
+        }
+
+        // Add particle effect to hero section
+        function initializeParticleEffect() {
+            const hero = document.querySelector('.hero');
+            if (!hero) return;
+            
+            const particleContainer = document.createElement('div');
+            particleContainer.className = 'particle-container';
+            particleContainer.style.cssText = `
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                overflow: hidden;
+                pointer-events: none;
+                z-index: 0;
+            `;
+            
+            hero.appendChild(particleContainer);
+            
+            // Create floating particles
+            for (let i = 0; i < 20; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.cssText = `
+                    position: absolute;
+                    width: ${Math.random() * 4 + 2}px;
+                    height: ${Math.random() * 4 + 2}px;
+                    background: rgba(255, 255, 255, ${Math.random() * 0.5 + 0.2});
+                    border-radius: 50%;
+                    left: ${Math.random() * 100}%;
+                    top: ${Math.random() * 100}%;
+                    animation: float ${Math.random() * 10 + 10}s infinite linear;
+                `;
+                particleContainer.appendChild(particle);
+            }
+        }
+
+        // Initialize particle effect
+        initializeParticleEffect();
+    </script>
+</body>
+</html>

@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inzopay - Transform Your Digital Ideas Into Reality</title>
+    <meta name="description" content="Secure and reliable platform for electronic payment processes and digital product management. Start your 14-day free trial today.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="rtl.css" id="rtl-styles" disabled>
+</head>
+<body>
+    <!-- Floating CTA -->
+    <div class="floating-cta" id="floating-cta">
+        <button class="floating-btn">
+            <i data-lucide="zap"></i>
+            <span data-en="Start Free Trial" data-ar="ابدأ التجربة المجانية">Start Free Trial</span>
+        </button>
+    </div>
+
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button id="lang-toggle" class="lang-btn">
+            <i data-lucide="globe"></i>
+            <span id="lang-text">العربية</span>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <i data-lucide="credit-card"></i>
+                    <span>Inzopay</span>
+                </div>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#features" class="nav-link" data-en="Features" data-ar="المميزات">Features</a>
+                <a href="#how-it-works" class="nav-link" data-en="How It Works" data-ar="كيف يعمل">How It Works</a>
+                <a href="#services" class="nav-link" data-en="Services" data-ar="الخدمات">Services</a>
+                <a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+                <button class="cta-btn primary" onclick="window.open('https://inzopay.com/auth/sginup', '_blank')">
+                    <span data-en="Try Free" data-ar="جرب مجاناً">Try Free</span>
+                    <i data-lucide="arrow-right"></i>
+                </button>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i data-lucide="star"></i>
+                    <span data-en="Trusted by 40,000+ users worldwide" data-ar="موثوق من قبل أكثر من 40,000 مستخدم حول العالم">Trusted by 40,000+ users worldwide</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-en="Transform Your Digital Ideas" data-ar="حول أفكارك الرقمية">Transform Your Digital Ideas</span>
+                    <span class="gradient-text" data-en="Into Reality" data-ar="إلى واقع">Into Reality</span>
+                </h1>
+                <p class="hero-description" data-en="Get ready to transform your ideas into digital reality with our advanced payment platform. Secure, fast, and reliable payment processing for your digital products." data-ar="استعد لتحويل أفكارك إلى واقع رقمي مع منصة الدفع المتقدمة لدينا. معالجة دفع آمنة وسريعة وموثوقة لمنتجاتك الرقمية.">
+                    Get ready to transform your ideas into digital reality with our advanced payment platform. Secure, fast, and reliable payment processing for your digital products.
+                </p>
+                <div class="hero-cta">
+                    <button class="cta-btn primary large" onclick="window.open('https://inzopay.com/auth/sginup', '_blank')">
+                        <span data-en="Start FREE for 14 Days" data-ar="ابدأ مجاناً لمدة 14 يوماً">Start FREE for 14 Days</span>
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                    <button class="cta-btn secondary large">
+                        <i data-lucide="play"></i>
+                        <span data-en="Watch Demo" data-ar="شاهد العرض التوضيحي">Watch Demo</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">40K+</div>
+                        <div class="stat-label" data-en="Happy Users" data-ar="مستخدم راضٍ">Happy Users</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">160K+</div>
+                        <div class="stat-label" data-en="Products Created" data-ar="منتج تم إنشاؤه">Products Created</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label" data-en="Uptime" data-ar="وقت التشغيل">Uptime</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="card-header">
+                        <div class="card-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="card-title" data-en="Payment Dashboard" data-ar="لوحة المدفوعات">Payment Dashboard</div>
+                    </div>
+                    <div class="card-content">
+                        <div class="metric">
+                            <div class="metric-icon">
+                                <i data-lucide="trending-up"></i>
+                            </div>
+                            <div class="metric-info">
+                                <div class="metric-value">$24,500</div>
+                                <div class="metric-label" data-en="Monthly Revenue" data-ar="الإيرادات الشهرية">Monthly Revenue</div>
+                            </div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-icon">
+                                <i data-lucide="users"></i>
+                            </div>
+                            <div class="metric-info">
+                                <div class="metric-value">1,250</div>
+                                <div class="metric-label" data-en="Active Customers" data-ar="العملاء النشطون">Active Customers</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Why Choose Inzopay?" data-ar="لماذا تختار Inzopay؟">Why Choose Inzopay?</h2>
+                <p class="section-description" data-en="Experience the advantages of our digital payment platform designed for modern businesses" data-ar="اكتشف مزايا منصة الدفع الرقمية المصممة للشركات الحديثة">Experience the advantages of our digital payment platform designed for modern businesses</p>
+            </div>
+            
+            <!-- Interactive Feature Showcase -->
+            <div class="feature-showcase">
+                <div class="feature-tabs">
+                    <button class="feature-tab active" data-feature="global">
+                        <i data-lucide="globe"></i>
+                        <span data-en="Global Reach" data-ar="الوصول العالمي">Global Reach</span>
+                    </button>
+                    <button class="feature-tab" data-feature="security">
+                        <i data-lucide="shield"></i>
+                        <span data-en="Security" data-ar="الأمان">Security</span>
+                    </button>
+                    <button class="feature-tab" data-feature="speed">
+                        <i data-lucide="zap"></i>
+                        <span data-en="Speed" data-ar="السرعة">Speed</span>
+                    </button>
+                </div>
+                
+                <div class="feature-content">
+                    <div class="feature-panel active" id="global-panel">
+                        <div class="feature-visual">
+                            <div class="world-map">
+                                <div class="continent" data-region="na">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">2.5M</span>
+                                </div>
+                                <div class="continent" data-region="eu">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">1.8M</span>
+                                </div>
+                                <div class="continent" data-region="as">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">3.2M</span>
+                                </div>
+                                <div class="continent" data-region="me">
+                                    <div class="pulse-dot"></div>
+                                    <span class="region-stats">850K</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-info">
+                            <h3 data-en="Reach Customers Worldwide" data-ar="وصل للعملاء حول العالم">Reach Customers Worldwide</h3>
+                            <p data-en="Process payments in 180+ countries with local payment methods and currencies. No geographic limitations." data-ar="معالجة المدفوعات في أكثر من 180 دولة بطرق دفع وعملات محلية. لا قيود جغرافية.">Process payments in 180+ countries with local payment methods and currencies. No geographic limitations.</p>
+                            <ul class="feature-benefits">
+                                <li><i data-lucide="check"></i><span data-en="Support for 40+ currencies" data-ar="دعم أكثر من 40 عملة">Support for 40+ currencies</span></li>
+                                <li><i data-lucide="check"></i><span data-en="Local payment methods" data-ar="طرق دفع محلية">Local payment methods</span></li>
+                                <li><i data-lucide="check"></i><span data-en="Multi-language checkout" data-ar="دفع متعدد اللغات">Multi-language checkout</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-panel" id="security-panel">
+                        <div class="feature-visual">
+                            <div class="security-shield">
+                                <div class="shield-layers">
+                                    <div class="shield-layer" data-layer="1"></div>
+                                    <div class="shield-layer" data-layer="2"></div>
+                                    <div class="shield-layer" data-layer="3"></div>
+                                </div>
+                                <div class="security-badges">
+                                    <div class="badge">PCI DSS</div>
+                                    <div class="badge">SSL</div>
+                                    <div class="badge">2FA</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-info">
+                            <h3 data-en="Bank-Level Security" data-ar="أمان على مستوى البنوك">Bank-Level Security</h3>
+                            <p data-en="Your data and customer payments are protected with enterprise-grade security measures and compliance standards." data-ar="بياناتك ومدفوعات العملاء محمية بتدابير أمنية على مستوى المؤسسات ومعايير الامتثال.">Your data and customer payments are protected with enterprise-grade security measures and compliance standards.</p>
+                            <ul class="feature-benefits">
+                                <li><i data-lucide="check"></i><span data-en="End-to-end encryption" data-ar="تشفير شامل">End-to-end encryption</span></li>
+                                <li><i data-lucide="check"></i><span data-en="Fraud detection AI" data-ar="ذكاء اصطناعي لكشف الاحتيال">Fraud detection AI</span></li>
+                                <li><i data-lucide="check"></i><span data-en="24/7 monitoring" data-ar="مراقبة على مدار الساعة">24/7 monitoring</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-panel" id="speed-panel">
+                        <div class="feature-visual">
+                            <div class="speed-meter">
+                                <div class="meter-background">
+                                    <div class="meter-fill"></div>
+                                    <div class="meter-needle"></div>
+                                </div>
+                                <div class="speed-stats">
+                                    <div class="stat-item">
+                                        <span class="stat-value">< 2s</span>
+                                        <span class="stat-label" data-en="Processing" data-ar="المعالجة">Processing</span>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span class="stat-value">99.9%</span>
+                                        <span class="stat-label" data-en="Uptime" data-ar="وقت التشغيل">Uptime</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="feature-info">
+                            <h3 data-en="Lightning-Fast Processing" data-ar="معالجة فائقة السرعة">Lightning-Fast Processing</h3>
+                            <p data-en="Instant payment processing and automated delivery ensure your customers get their products immediately after purchase." data-ar="معالجة فورية للمدفوعات وتسليم آلي يضمن حصول عملائك على منتجاتهم فور الشراء.">Instant payment processing and automated delivery ensure your customers get their products immediately after purchase.</p>
+                            <ul class="feature-benefits">
+                                <li><i data-lucide="check"></i><span data-en="Real-time processing" data-ar="معالجة في الوقت الفعلي">Real-time processing</span></li>
+                                <li><i data-lucide="check"></i><span data-en="Instant notifications" data-ar="إشعارات فورية">Instant notifications</span></li>
+                                <li><i data-lucide="check"></i><span data-en="Auto-delivery system" data-ar="نظام التسليم الآلي">Auto-delivery system</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traditional Features Grid -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="dollar-sign"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Low Setup Costs" data-ar="تكاليف إعداد منخفضة">Low Setup Costs</h3>
+                    <p class="feature-description" data-en="No physical inventory means lower startup and ongoing operational costs for your business." data-ar="لا يعني وجود مخزون مادي تكاليف بدء تشغيل وتشغيل أقل لعملك.">No physical inventory means lower startup and ongoing operational costs for your business.</p>
+                    <div class="feature-stats">
+                        <div class="stat-mini">
+                            <span class="stat-number">$0</span>
+                            <span class="stat-label" data-en="Setup Fee" data-ar="رسوم الإعداد">Setup Fee</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="repeat"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Recurring Revenue" data-ar="الإيرادات المتكررة">Recurring Revenue</h3>
+                    <p class="feature-description" data-en="Sell memberships, subscriptions, and access licenses to generate continuous income streams." data-ar="بع العضويات والاشتراكات وتراخيص الوصول لتوليد تدفقات دخل مستمرة.">Sell memberships, subscriptions, and access licenses to generate continuous income streams.</p>
+                    <div class="feature-stats">
+                        <div class="stat-mini">
+                            <span class="stat-number">85%</span>
+                            <span class="stat-label" data-en="Revenue Growth" data-ar="نمو الإيرادات">Revenue Growth</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i data-lucide="smile"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Customer Satisfaction" data-ar="رضا العملاء">Customer Satisfaction</h3>
+                    <p class="feature-description" data-en="Convenient access anywhere meets customer demand for instant gratification and seamless experience." data-ar="الوصول المريح في أي مكان يلبي طلب العملاء للإشباع الفوري والتجربة السلسة.">Convenient access anywhere meets customer demand for instant gratification and seamless experience.</p>
+                    <div class="feature-stats">
+                        <div class="stat-mini">
+                            <span class="stat-number">4.9/5</span>
+                            <span class="stat-label" data-en="User Rating" data-ar="تقييم المستخدم">User Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="How It Works" data-ar="كيف يعمل">How It Works</h2>
+                <p class="section-description" data-en="Get started with Inzopay in three simple steps" data-ar="ابدأ مع Inzopay في ثلاث خطوات بسيطة">Get started with Inzopay in three simple steps</p>
+            </div>
+            
+            <!-- Interactive Step Process -->
+            <div class="process-timeline">
+                <div class="timeline-track">
+                    <div class="timeline-progress" id="timeline-progress"></div>
+                </div>
+                
+                <div class="process-steps">
+                    <div class="process-step active" data-step="1">
+                        <div class="step-marker">
+                            <div class="step-number">1</div>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-visual">
+                                <div class="signup-mockup">
+                                    <div class="mockup-window">
+                                        <div class="window-header">
+                                            <div class="window-dots">
+                                                <span></span><span></span><span></span>
+                                            </div>
+                                            <div class="window-title" data-en="Sign Up" data-ar="التسجيل">Sign Up</div>
+                                        </div>
+                                        <div class="signup-form">
+                                            <div class="form-field">
+                                                <div class="field-label" data-en="Email" data-ar="البريد الإلكتروني">Email</div>
+                                                <div class="field-input typing-animation"></div>
+                                            </div>
+                                            <div class="form-field">
+                                                <div class="field-label" data-en="Password" data-ar="كلمة المرور">Password</div>
+                                                <div class="field-input password-dots"></div>
+                                            </div>
+                                            <div class="signup-button">
+                                                <span data-en="Create Account" data-ar="إنشاء حساب">Create Account</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-info">
+                                <h3 class="step-title" data-en="Create Your Account" data-ar="أنشئ حسابك">Create Your Account</h3>
+                                <p class="step-description" data-en="Sign up for free in under 2 minutes. No credit card required for your 14-day trial." data-ar="اشترك مجاناً في أقل من دقيقتين. لا حاجة لبطاقة ائتمان لتجربة الـ 14 يوماً.">Sign up for free in under 2 minutes. No credit card required for your 14-day trial.</p>
+                                <ul class="step-features">
+                                    <li><i data-lucide="check"></i><span data-en="Free 14-day trial" data-ar="تجربة مجانية لمدة 14 يوماً">Free 14-day trial</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="No credit card needed" data-ar="لا حاجة لبطاقة ائتمان">No credit card needed</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Instant access" data-ar="وصول فوري">Instant access</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step" data-step="2">
+                        <div class="step-marker">
+                            <div class="step-number">2</div>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-visual">
+                                <div class="dashboard-mockup">
+                                    <div class="dashboard-header">
+                                        <div class="nav-item active" data-en="Products" data-ar="المنتجات">Products</div>
+                                        <div class="nav-item" data-en="Settings" data-ar="الإعدادات">Settings</div>
+                                        <div class="nav-item" data-en="Analytics" data-ar="التحليلات">Analytics</div>
+                                    </div>
+                                    <div class="dashboard-content">
+                                        <div class="product-card">
+                                            <div class="product-icon"><i data-lucide="file-text"></i></div>
+                                            <div class="product-info">
+                                                <div class="product-name" data-en="Digital Course" data-ar="دورة رقمية">Digital Course</div>
+                                                <div class="product-price">$97</div>
+                                            </div>
+                                            <div class="product-status active" data-en="Active" data-ar="نشط">Active</div>
+                                        </div>
+                                        <div class="add-product-btn">
+                                            <i data-lucide="plus"></i>
+                                            <span data-en="Add Product" data-ar="إضافة منتج">Add Product</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-info">
+                                <h3 class="step-title" data-en="Setup Your Products" data-ar="أعد منتجاتك">Setup Your Products</h3>
+                                <p class="step-description" data-en="Configure your digital products, pricing, and payment options with our intuitive dashboard." data-ar="اضبط منتجاتك الرقمية والأسعار وخيارات الدفع باستخدام لوحة التحكم البديهية.">Configure your digital products, pricing, and payment options with our intuitive dashboard.</p>
+                                <ul class="step-features">
+                                    <li><i data-lucide="check"></i><span data-en="Drag & drop setup" data-ar="إعداد بالسحب والإفلات">Drag & drop setup</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Multiple payment methods" data-ar="طرق دفع متعددة">Multiple payment methods</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Custom branding" data-ar="علامة تجارية مخصصة">Custom branding</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step" data-step="3">
+                        <div class="step-marker">
+                            <div class="step-number">3</div>
+                            <div class="step-pulse"></div>
+                        </div>
+                        <div class="step-content">
+                            <div class="step-visual">
+                                <div class="sales-mockup">
+                                    <div class="sales-header">
+                                        <div class="sales-title" data-en="Live Sales" data-ar="المبيعات المباشرة">Live Sales</div>
+                                        <div class="sales-indicator">
+                                            <div class="indicator-dot"></div>
+                                            <span data-en="Live" data-ar="مباشر">Live</span>
+                                        </div>
+                                    </div>
+                                    <div class="sales-activity">
+                                        <div class="sale-item">
+                                            <div class="customer-avatar">👤</div>
+                                            <div class="sale-info">
+                                                <div class="customer-name">John D.</div>
+                                                <div class="product-bought" data-en="purchased Digital Course" data-ar="اشترى الدورة الرقمية">purchased Digital Course</div>
+                                            </div>
+                                            <div class="sale-amount">$97</div>
+                                        </div>
+                                        <div class="sale-item">
+                                            <div class="customer-avatar">✨</div>
+                                            <div class="sale-info">
+                                                <div class="customer-name">Sarah M.</div>
+                                                <div class="product-bought" data-en="subscribed to Pro Plan" data-ar="اشتركت في الخطة المتقدمة">subscribed to Pro Plan</div>
+                                            </div>
+                                            <div class="sale-amount">$49</div>
+                                        </div>
+                                    </div>
+                                    <div class="revenue-counter">
+                                        <div class="counter-label" data-en="Today's Revenue" data-ar="إيرادات اليوم">Today's Revenue</div>
+                                        <div class="counter-value">$1,247</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="step-info">
+                                <h3 class="step-title" data-en="Start Selling" data-ar="ابدأ البيع">Start Selling</h3>
+                                <p class="step-description" data-en="Launch your payment pages and start receiving payments instantly from customers worldwide." data-ar="أطلق صفحات الدفع الخاصة بك وابدأ في تلقي المدفوعات فوراً من العملاء حول العالم.">Launch your payment pages and start receiving payments instantly from customers worldwide.</p>
+                                <ul class="step-features">
+                                    <li><i data-lucide="check"></i><span data-en="Real-time notifications" data-ar="إشعارات في الوقت الفعلي">Real-time notifications</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Automatic delivery" data-ar="تسليم تلقائي">Automatic delivery</span></li>
+                                    <li><i data-lucide="check"></i><span data-en="Global payments" data-ar="مدفوعات عالمية">Global payments</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step Navigation -->
+            <div class="step-navigation">
+                <button class="step-nav-btn" data-target="1">
+                    <span class="nav-number">1</span>
+                    <span class="nav-label" data-en="Sign Up" data-ar="التسجيل">Sign Up</span>
+                </button>
+                <button class="step-nav-btn" data-target="2">
+                    <span class="nav-number">2</span>
+                    <span class="nav-label" data-en="Setup" data-ar="الإعداد">Setup</span>
+                </button>
+                <button class="step-nav-btn" data-target="3">
+                    <span class="nav-number">3</span>
+                    <span class="nav-label" data-en="Sell" data-ar="البيع">Sell</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Complete Payment Solution" data-ar="حل الدفع الكامل">Complete Payment Solution</h2>
+                <p class="section-description" data-en="Everything you need to manage and grow your digital business" data-ar="كل ما تحتاجه لإدارة وتنمية عملك الرقمي">Everything you need to manage and grow your digital business</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card featured">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="credit-card"></i>
+                        </div>
+                        <h3 class="service-title" data-en="Optimized Checkout" data-ar="دفع محسن">Optimized Checkout</h3>
+                    </div>
+                    <p class="service-description" data-en="Create conversion-optimized checkout pages with customizable designs that maximize your sales potential." data-ar="أنشئ صفحات دفع محسنة للتحويل مع تصاميم قابلة للتخصيص تزيد من إمكانات مبيعاتك.">Create conversion-optimized checkout pages with customizable designs that maximize your sales potential.</p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check"></i><span data-en="Mobile-responsive design" data-ar="تصميم متجاوب مع الهاتف المحمول">Mobile-responsive design</span></li>
+                        <li><i data-lucide="check"></i><span data-en="Multiple payment methods" data-ar="طرق دفع متعددة">Multiple payment methods</span></li>
+                        <li><i data-lucide="check"></i><span data-en="Abandoned cart recovery" data-ar="استرداد السلة المهجورة">Abandoned cart recovery</span></li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="link"></i>
+                        </div>
+                        <h3 class="service-title" data-en="Payment Gateway Integration" data-ar="تكامل بوابة الدفع">Payment Gateway Integration</h3>
+                    </div>
+                    <p class="service-description" data-en="Seamlessly integrate with popular payment gateways including Stripe, PayPal, and regional providers." data-ar="تكامل سلس مع بوابات الدفع الشائعة بما في ذلك Stripe و PayPal ومقدمي الخدمات الإقليميين.">Seamlessly integrate with popular payment gateways including Stripe, PayPal, and regional providers.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="truck"></i>
+                        </div>
+                        <h3 class="service-title" data-en="Automated Delivery" data-ar="التسليم الآلي">Automated Delivery</h3>
+                    </div>
+                    <p class="service-description" data-en="Secure automated delivery systems with encrypted tracking and authentication for digital products." data-ar="أنظمة تسليم آلية آمنة مع تتبع مشفر ومصادقة للمنتجات الرقمية.">Secure automated delivery systems with encrypted tracking and authentication for digital products.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i data-lucide="bar-chart"></i>
+                        </div>
+                        <h3 class="service-title" data-en="Analytics & Reports" data-ar="التحليلات والتقارير">Analytics & Reports</h3>
+                    </div>
+                    <p class="service-description" data-en="Comprehensive analytics and detailed reports to help you understand your customers and optimize performance." data-ar="تحليلات شاملة وتقارير مفصلة لمساعدتك على فهم عملائك وتحسين الأداء.">Comprehensive analytics and detailed reports to help you understand your customers and optimize performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Trusted by Leading Companies" data-ar="موثوق من قبل الشركات الرائدة">Trusted by Leading Companies</h2>
+                <p class="section-description" data-en="Join thousands of businesses that trust Inzopay for their payment processing" data-ar="انضم إلى آلاف الشركات التي تثق في Inzopay لمعالجة مدفوعاتها">Join thousands of businesses that trust Inzopay for their payment processing</p>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <i data-lucide="briefcase"></i>
+                    <span>TechCorp</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="building"></i>
+                    <span>InnovateHub</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="layers"></i>
+                    <span>DigitalFlow</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="cpu"></i>
+                    <span>CloudTech</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="network"></i>
+                    <span>ConnectPro</span>
+                </div>
+                <div class="partner-logo">
+                    <i data-lucide="database"></i>
+                    <span>DataSoft</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title" data-en="Ready to Transform Your Business?" data-ar="هل أنت مستعد لتحويل عملك؟">Ready to Transform Your Business?</h2>
+                <p class="cta-description" data-en="Join thousands of businesses already using Inzopay to grow their revenue. Start your free trial today." data-ar="انضم إلى آلاف الشركات التي تستخدم Inzopay بالفعل لتنمية إيراداتها. ابدأ تجربتك المجانية اليوم.">Join thousands of businesses already using Inzopay to grow their revenue. Start your free trial today.</p>
+                <div class="cta-buttons">
+                    <button class="cta-btn primary large" onclick="window.open('https://inzopay.com/auth/sginup', '_blank')">
+                        <span data-en="Start FREE for 14 Days" data-ar="ابدأ مجاناً لمدة 14 يوماً">Start FREE for 14 Days</span>
+                        <i data-lucide="arrow-right"></i>
+                    </button>
+                    <button class="cta-btn secondary large">
+                        <i data-lucide="phone"></i>
+                        <span data-en="Schedule Demo" data-ar="جدولة عرض توضيحي">Schedule Demo</span>
+                    </button>
+                </div>
+                <div class="cta-note">
+                    <i data-lucide="check-circle"></i>
+                    <span data-en="No credit card required • Setup in under 2 minutes" data-ar="لا حاجة لبطاقة ائتمان • الإعداد في أقل من دقيقتين">No credit card required • Setup in under 2 minutes</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="contact-title" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</h2>
+                    <p class="contact-description" data-en="Have questions? Our team is here to help you succeed with Inzopay." data-ar="لديك أسئلة؟ فريقنا هنا لمساعدتك على النجاح مع Inzopay.">Have questions? Our team is here to help you succeed with Inzopay.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3 data-en="Email Support" data-ar="الدعم عبر البريد الإلكتروني">Email Support</h3>
+                                <p>support@inzopay.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i data-lucide="message-circle"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3 data-en="Live Chat" data-ar="الدردشة المباشرة">Live Chat</h3>
+                                <p data-en="Available 24/7" data-ar="متاح 24/7">Available 24/7</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i data-lucide="book-open"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3 data-en="Documentation" data-ar="الوثائق">Documentation</h3>
+                                <p data-en="Comprehensive guides" data-ar="أدلة شاملة">Comprehensive guides</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="app-download">
+                        <h3 data-en="Download Our App" data-ar="حمل تطبيقنا">Download Our App</h3>
+                        <div class="download-buttons">
+                            <button class="download-btn">
+                                <i data-lucide="smartphone"></i>
+                                <div>
+                                    <span class="download-text" data-en="Download on the" data-ar="حمل من">Download on the</span>
+                                    <span class="download-store">App Store</span>
+                                </div>
+                            </button>
+                            <button class="download-btn">
+                                <i data-lucide="play"></i>
+                                <div>
+                                    <span class="download-text" data-en="Get it on" data-ar="احصل عليه من">Get it on</span>
+                                    <span class="download-store">Google Play</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form class="form">
+                        <div class="form-group">
+                            <label for="name" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-en="Email Address" data-ar="عنوان البريد الإلكتروني">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company" data-en="Company" data-ar="الشركة">Company</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-btn primary">
+                            <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                            <i data-lucide="send"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i data-lucide="credit-card"></i>
+                        <span>Inzopay</span>
+                    </div>
+                    <p class="footer-description" data-en="Transform your digital ideas into reality with our secure and reliable payment platform." data-ar="حول أفكارك الرقمية إلى واقع مع منصة الدفع الآمنة والموثوقة لدينا.">Transform your digital ideas into reality with our secure and reliable payment platform.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3 data-en="Product" data-ar="المنتج">Product</h3>
+                        <ul>
+                            <li><a href="#features" data-en="Features" data-ar="المميزات">Features</a></li>
+                            <li><a href="#" data-en="Pricing" data-ar="الأسعار">Pricing</a></li>
+                            <li><a href="#services" data-en="Services" data-ar="الخدمات">Services</a></li>
+                            <li><a href="#" data-en="API Documentation" data-ar="وثائق API">API Documentation</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3 data-en="Company" data-ar="الشركة">Company</h3>
+                        <ul>
+                            <li><a href="#" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                            <li><a href="#" data-en="Careers" data-ar="الوظائف">Careers</a></li>
+                            <li><a href="#" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                            <li><a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3 data-en="Support" data-ar="الدعم">Support</h3>
+                        <ul>
+                            <li><a href="#" data-en="Help Center" data-ar="مركز المساعدة">Help Center</a></li>
+                            <li><a href="#" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a></li>
+                            <li><a href="#" data-en="Terms of Service" data-ar="شروط الخدمة">Terms of Service</a></li>
+                            <li><a href="#" data-en="Security" data-ar="الأمان">Security</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Inzopay. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+                <div class="footer-legal">
+                    <a href="#" data-en="Privacy" data-ar="الخصوصية">Privacy</a>
+                    <a href="#" data-en="Terms" data-ar="الشروط">Terms</a>
+                    <a href="#" data-en="Cookies" data-ar="ملفات تعريف الارتباط">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
